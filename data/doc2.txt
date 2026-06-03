@@ -1,0 +1,3 @@
+Product API overview
+
+This document outlines the product API endpoints, authentication, and common usage patterns for data retrieval.

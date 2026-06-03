@@ -1,0 +1,3 @@
+Company onboarding guide
+
+This document describes the onboarding process, team contacts, and deployment checklist for internal tools.
